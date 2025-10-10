@@ -159,6 +159,44 @@ section {
     font-size: 2.5rem;
 }
 
+#blog-preview {
+    background: var(--light-gray);
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 10px;
+    width: 85%;
+    margin: 0 auto 40px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+#blog-preview h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--midnight-blue);
+}
+
+#blog-preview p {
+    max-width: 70ch;
+    margin: 0 auto 24px auto;
+    line-height: 1.6;
+}
+
+#blog-preview .btn {
+    background: var(--sapphire);
+    color: var(--white);
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+#blog-preview .btn:hover {
+    background: var(--midnight-blue);
+    transform: translateY(-3px);
+}
+
 /* About Section */
 #about {
     text-align: center;
