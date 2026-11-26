@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-14T12:43:54.993397+00:00",
+  "cpuOnly": true,
+  "activeRunId": null,
+  "runs": [
+    {
+      "id": "4a29ca2d7a84",
+      "topic": "The Canvas breach checks school IT teams should run now",
+      "startedAt": "2026-05-14T11:57:51.372726+00:00",
+      "updatedAt": "2026-05-14T12:00:10.563410+00:00",
+      "status": "succeeded",
+      "stage": "complete",
+      "message": "Blog generation completed and saved.",
+      "progress": 100,
+      "cpuOnly": true,
+      "details": {
+        "review_url": "/admin/runtime/reviews/4a29ca2d7a84.json",
+        "file_url": "/blog/2026-05-14-canvas-breach-the-checks-operators-should-run-this-week",
+        "cover_image": "/images/generated/2026-05-14-canvas-breach-the-checks-operators-should-run-this-week.png",
+        "iterations": 2
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "7af5ab44aed6",
+      "runId": "4a29ca2d7a84",
+      "topic": "The Canvas breach checks school IT teams should run now",
+      "stage": "complete",
+      "status": "succeeded",
+      "message": "Retained as the canonical Canvas briefing after duplicate cleanup.",
+      "progress": 100,
+      "cpuOnly": true,
+      "timestamp": "2026-05-14T12:43:54.993397+00:00",
+      "details": {
+        "review_url": "/admin/runtime/reviews/4a29ca2d7a84.json",
+        "file_url": "/blog/2026-05-14-canvas-breach-the-checks-operators-should-run-this-week",
+        "cover_image": "/images/generated/2026-05-14-canvas-breach-the-checks-operators-should-run-this-week.png",
+        "iterations": 2
+      }
+    }
+  ]
+}
